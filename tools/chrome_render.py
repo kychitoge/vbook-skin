@@ -1,3 +1,9 @@
+"""Cross-platform SVG rasterization helper using headless Chrome or Edge.
+
+Requires ImageMagick (``magick``) when converting the temporary PNG screenshot
+to a stripped PNG or JPEG target. Set the ``CHROME`` environment variable to
+override browser auto-detection.
+"""
 import os, pathlib, re, shutil, subprocess
 
 def _find_chrome() -> str:

@@ -1,3 +1,26 @@
 {
-  "skins": []
+  "skins": [
+    {
+      "id": "pixel_koi_pond",
+      "name": {
+        "en": "Pixel Koi Pond",
+        "vi": "Hồ cá Koi"
+      },
+      "description": {
+        "en": "Calm koi pond skin with procedural fish, lilies, and Flat / Material3 / LiquidGlass support.",
+        "vi": "Hồ cá Koi tối giản với cá bơi, hoa súng, hỗ trợ Flat, Material3 và LiquidGlass."
+      },
+      "author": "kychitoge",
+      "version": 9,
+      "minApp": 3,
+      "preview": "https://raw.githubusercontent.com/kychitoge/vbook-skin/main/dist/previews/pixel_koi_pond.png?v=9",
+      "appPreview": "https://raw.githubusercontent.com/kychitoge/vbook-skin/main/dist/previews/pixel_koi_pond_app.png?v=9",
+      "url": "https://raw.githubusercontent.com/kychitoge/vbook-skin/main/dist/pixel_koi_pond.zip?v=9",
+      "size": 6527200,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    }
+  ]
 }
